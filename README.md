@@ -25,6 +25,13 @@ on-bottom only) and compares models trained on 1 ft data with the same models tr
 chunks, scored on the same target: chunk ROP. This mimics what is lost when a rig only
 reports once per shift.
 
+## Nigerian rig reports (private)
+`src/parse_reports.py` turns WhatsApp shift reports into one row per report: time window,
+depth from/to, flow, SPP, RPM, WOB, torque, string weights, mud weight, losses, lithology and
+surveys. It flags impossible values (negative footage, typo depths, duplicated reports) instead
+of guessing, and never stores sender names. The reports are confidential, so they live in
+`data/private/`, which git ignores.
+
 ## Run
 ```
 python -m venv .venv
