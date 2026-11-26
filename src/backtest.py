@@ -16,6 +16,7 @@ import pandas as pd
 
 from baselines import OTHER, PHYSICS
 from load_forge import CLEAN, load_clean
+from ml_models import ML, add_context
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
@@ -33,6 +34,7 @@ MODELS = dict(OTHER)
 for name, fn in PHYSICS.items():
     MODELS[f"{name}_all"] = fn
     MODELS[f"{name}_recent"] = partial(windowed, fn)
+MODELS.update(ML)
 
 
 def score(y, p) -> dict:
@@ -41,6 +43,7 @@ def score(y, p) -> dict:
 
 
 def run(df: pd.DataFrame) -> pd.DataFrame:
+    df = add_context(df)  # context per row uses only footage above its block boundary
     rows, origin = [], FIRST_ORIGIN_FT
     while origin < df.depth_ft.max():
         train = df[df.depth_ft <= origin]
@@ -66,7 +69,7 @@ if __name__ == "__main__":
     df = pd.read_csv(CLEAN) if CLEAN.exists() else load_clean()[0]
     res = run(df)
     RESULTS.mkdir(exist_ok=True)
-    res.to_csv(RESULTS / "backtest_baselines.csv", index=False)
+    res.to_csv(RESULTS / "backtest_all_models.csv", index=False)
     s = summary(res)
-    s.to_csv(RESULTS / "baseline_summary.csv")
+    s.to_csv(RESULTS / "model_summary.csv")
     print(s.to_string())

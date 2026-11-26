@@ -1,0 +1,13 @@
+model,mae_fph,mdape_pct,worst_block_pct,blocks_won
+persistence,9.4,29.4,54.6,3
+teale_energy,11.2,35.3,67.9,0
+bourgoyne_recent,10.0,35.9,80.2,3
+ml_raw,10.1,38.0,113.0,3
+power_law_recent,11.2,39.7,122.2,1
+bourgoyne_all,12.0,42.8,77.4,0
+ml_hybrid,13.5,44.2,124.6,1
+bingham_recent,12.9,47.4,124.2,0
+bingham_all,16.2,61.5,153.7,0
+power_law_all,16.3,68.7,166.4,1
+maurer_recent,39.1,89.8,332.2,1
+maurer_all,80.5,270.3,1106.3,0
