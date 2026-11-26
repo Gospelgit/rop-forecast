@@ -1,0 +1,8 @@
+date,start_hr,field,value,reason
+2026-10-24,12,drop,1,spud report: washing down F/119 T/251 not drilling
+2026-10-26,9,spp_off_psi,430,typo 460/4300 read as 460/430
+2026-10-27,18,depth_from,2398,typo F/23981ft read as F/2398ft
+2026-11-09,9,lith_depth,2920,typo @21920ft read as @2920ft
+2026-11-14,6,drop,1,repeat of 00:00 report (same F/4425 T/4645)
+2026-11-14,22,start_hr,12,typo window 22:00-15:00 read as 12:00-15:00
+2026-11-14,22,hours,3,window 12:00-15:00
