@@ -16,7 +16,14 @@ fitted on all history and on the last 300 ft only. See `src/baselines.py`.
 `ml_raw`: gradient boosting on WOB, RPM, torque, pump pressure and flow.
 `ml_hybrid`: the same plus what the physics knew at the start of each block (recent ROP,
 recent Teale energy, Teale and Bourgoyne-Young predictions). Every row only uses footage
-above its block boundary, for training and testing alike. See `src/ml_models.py`.
+above its block boundary, for training and testing alike. Both also run on the last 300 ft
+and the last 1,000 ft only (`_recent300`, `_recent1000`). See `src/ml_models.py`.
+
+## Resolution test
+`src/resolution.py` turns the 1 ft data into report-like 3-hour chunks (time per foot = 1/ROP,
+on-bottom only) and compares models trained on 1 ft data with the same models trained on the
+chunks, scored on the same target: chunk ROP. This mimics what is lost when a rig only
+reports once per shift.
 
 ## Run
 ```
@@ -26,6 +33,7 @@ pip install -r requirements.txt
 cd src
 python load_forge.py           # clean the data
 python backtest.py             # run every model in the rolling backtest
+python resolution.py           # 1 ft vs 3-hour report resolution
 ```
 
 ## Data

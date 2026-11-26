@@ -1,0 +1,7 @@
+,mdape_pct,mdape_pct,mae_fph,mae_fph,worst_block_pct,worst_block_pct
+resolution,fine,report,fine,report,fine,report
+model,,,,,,
+bourgoyne_recent,46.7,94.2,10.8,36.2,122.7,577.2
+ml_raw_recent1000,41.1,52.4,10.2,13.5,100.8,266.8
+persistence,44.3,41.9,11.9,11.0,123.9,152.0
+teale_energy,44.5,45.4,11.6,13.1,87.5,123.6
