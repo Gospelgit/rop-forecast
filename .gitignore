@@ -4,3 +4,9 @@ __pycache__/
 data/clean/
 # confidential rig reports: never commit
 data/private/
+
+# USROP (Volve) benchmark: clone it, don't commit (CC BY-NC-SA, ~450 MB)
+data/raw/usrop/
+
+# large FORGE Pason 1-second files: keep local only
+data/raw/forge_78b32/*sec*.csv
