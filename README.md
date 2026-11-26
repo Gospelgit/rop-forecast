@@ -12,6 +12,12 @@ Persistence (last 100 ft), Bingham (1964), Maurer (1962), generalised power law,
 Bourgoyne & Young (1974, reduced) and Teale (1965) specific energy. Each physics model is
 fitted on all history and on the last 300 ft only. See `src/baselines.py`.
 
+## Machine learning
+`ml_raw`: gradient boosting on WOB, RPM, torque, pump pressure and flow.
+`ml_hybrid`: the same plus what the physics knew at the start of each block (recent ROP,
+recent Teale energy, Teale and Bourgoyne-Young predictions). Every row only uses footage
+above its block boundary, for training and testing alike. See `src/ml_models.py`.
+
 ## Run
 ```
 python -m venv .venv
@@ -19,7 +25,7 @@ python -m venv .venv
 pip install -r requirements.txt
 cd src
 python load_forge.py           # clean the data
-python backtest.py             # run all baselines in the rolling backtest
+python backtest.py             # run every model in the rolling backtest
 ```
 
 ## Data
