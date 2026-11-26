@@ -1,0 +1,2823 @@
+*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 24TH OCTOBER 2026. @12:00 – 15:00 HRS*
+
+  *SPUD OPERATION*
+
+** Secured 16" Riser with hang off-line. Carry-out Pre-spud checks by all concerned supervisors.
+
+** M/U 12-1/4” RR TCR bit (LS117 GC, S/N: 204835, dressed with 3X20, 1X16 CJ) Bit sub c/w float valve & TOTCO RING + 2X8” DC + X/O 3X5” HWDP & M/U TDS.
+
+** Checked TOTCO ring & Gyro tool compatibility on drill floor …ok
+
+** Held pre-job safety meeting with crew, performed prayers & Puja
+
+** RIH 12-1/4" Spud BHA, tagged btm at 119ft with 2kips.
+
+** Recorded depth & Spud well as UTA-64 on 24th October 2026 @13:00hrs.
+
+** Wash down 12-1/4" Spud BHA with 200GPM F/119ft T/251ft
+* Took returns through cellar
+
+*DRILLING PARAMETERS*
+F/R - 250gpm
+SPP - 65psi
+RPM - 40
+TORQ - 1-2kft-lb
+
+** Monitor well through A/tank.
+
+** Cont’d general maintenance and house-keeping.
+
+*Mwt in hole 8.6ppg WBM*
+
+*16" CP SHOE @259FT*
+
+_*Well Eng'g Team*_
+
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 24TH OCTOBER 2026. @15:00 – 18:00 HRS*
+
+*12-1/4” HOLE OPERATION*
+
+** @247FT pumped 20 bbl HI-VIS & CHC with 300gpm/160psi
+
+** Broke off conn & spaced out drill string T/246 FT. RIH TOTCO survey on rig slickline
+
+** POOH & recorded 3 deg @246 FT.
+
+** Drilled 12-1/4” vertical hole F/247 FT T/295 FT.
+
+*DRILLING PARAMETERS
+FLOW: 300gpm
+SPP OFF/ON BTM: 160 psi
+RPM 60
+WOB: 0-1 kips
+TORQ :0-1 kftlb
+STRING WT: ⬆️175⬇️75🔄75kips
+MWT: 8.6 ppg
+FV IN/OUT: 45/44 sec.
+
+** Took returns via cellar
+
+** Monitor well through A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.6ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 24TH OCTOBER 2026. @18:00 – 21:00 HRS*
+
+*12-1/4” HOLE OPERATION*
+
+** Cont'd drilling 12-1/4" vertical hole in rotary mode F/295ft T/426ft
+  * Pumped 20bbls hi-vis LCM pill every std drilled
+  * Wash up & ream dn each std prior to conn.
+  * Added LCM pills & drilling detergent to the system.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 350 GPM
+* SPP (on/off): 200/190 PSI
+* RPM: 80
+* WOB: 0 - 2 KIPS
+* TORQUE (OFF/ON): 0 - 1/0- 1 KFTLB.
+* STRING WT: ⬆️97⬇️97🔄97kips
+* MWT: 8.6 PPG
+* FV IN/OUT: 44/43 SEC
+* DYN LOSS: 10 - 15 BPH.
+
+** LITHOLOGY @ 400 FT:
+* SAND: 80%
+* CLAY: 10%
+* LIGNITE: 10%
+
+** Monitoring well through A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.6ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 24TH OCTOBER 2026. @21:00 – 24:00 HRS*
+
+*12-1/4” HOLE OPERATION*
+
+** Waited on weather due to heavy rainfall & severe lightning. meanwhile, washed up & washed down drill string with 250gpm/125psi.
+
+** Switched off MLU system & TDS
+
+** Cont'd drilling 12-1/4" vertical hole in rotary mode F/426ft T/535ft
+  * Pumped 20bbls hi-vis/lo-vis LCM pill every std drilled
+  * Wash up & ream dn each std prior to conn.
+  * Added LCM pills & drilling detergent to the system.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 400 GPM
+* SPP (on/off): 300/290 PSI
+* RPM: 80
+* WOB: 0 - 2 KIPS
+* TORQUE (OFF/ON): 0 - 1/0- 1 KFTLB.
+* STRING WT: ⬆️100⬇️100🔄100kips
+* MWT: 8.6 PPG
+* FV IN/OUT: 43/42 SEC
+* DYN LOSS: 10 - 15 BPH.
+
+** LITHOLOGY @ 490 FT:
+* SAND: 70%
+* CLAY: 20%
+* LIGNITE: 10%
+
+** Monitoring well through A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.6ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 25TH OCTOBER 2026. @00:00 – 06:00 HRS*
+
+*12-1/4” HOLE OPERATION*
+
+** Cont'd drilling 12-1/4" vertical hole in rotary mode F/535ft T/743ft
+  * Pumped 20bbls hi-vis/lo-vis LCM pill every std drilled
+  * Wash up & ream dn each std prior to conn.
+  * Added LCM pills & drilling detergent to the system.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 400 GPM
+* SPP (on/off): 320/300 PSI
+* RPM: 80
+* WOB: 0 - 2 KIPS
+* TORQUE (ON/OFF): 0 - 2/0- 1 KFTLB.
+* STRING WT: ⬆️110⬇️110🔄110kips
+* MWT: 8.6 PPG
+* FV IN/OUT: 43/42 SEC
+* DYN LOSS: 5 - 10 BPH.
+
+** LITHOLOGY @ 743 FT:
+* SAND: 70%
+* CLAY: 20%
+* LIGNITE: 10%
+
+** Spaced out T/710ft & RIH GYRO tool
+
+** Monitoring well through A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.6ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 25TH OCTOBER 2026. @18:00 – 21:00 HRS*
+
+*12-1/4” HOLE OPERATION*
+
+** Resumed drilling 12-1/4" vertical hole in rotary mode F/743 ft T/770 ft.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 400 gpm
+* SPP (on/off): 380/360 psi
+* RPM: 40
+* WOB: 0 - 2 KIPS
+* TORQUE (ON/OFF): 0 - 2/0- 1 KFTLB.
+* STRING WT: ⬆️114⬇️114🔄114kips
+* MWT: 8.6 PPG
+* FV IN/OUT: 44/43 SEC
+* DYN LOSS: 8 - 10 BPH.
+
+** LITHOLOGY @ 765 FT:
+* SAND: 70%
+* CLAY: 20%
+* LIGNITE: 10%
+
+** Recorded mwd survey - clean.
+
+** Wash up & ream on each std prior to conn
+
+** Added lcm pills & drilling detergent to the system.
+
+** Spaced out string to 764 ft, Oriented MWD tool face to 145 deg as per DD/MWD, R/U GYRO, RIH T/678 FT.
+* Recorded GYRO tool face at 149.22 deg
+
+** POOH GYRO tool & R/D GYRO
+
+** Washed down F/764FT & tagged btm @770ft with 400gpm/380psi,
+
+** Oriented MWD TOOL FACE to 145 deg & kicked off well F/770ft.
+
+** DRILLED 12-1/4” DIR HOLE IN ROTARY & SLIDING MODE F/770ft T/946ft
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 400 gpm
+* SPP (on/off): 400/380 psi
+* RPM: 40
+* WOB: 0 - 2 kips
+* TORQUE (ON/OFF): 0 - 2/0- 1 kftlb.
+* STRING WT: ⬆️117⬇️117🔄113kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 44/43 sec
+* DYN LOSS: 8 - 10 bph.
+
+** LITHOLOGY @ 850 ft:
+* SAND: 90%
+* CLAY: 10%
+* LIGNITE: 0%
+
+** Flagged MWD survey due to magnetic interference:
+@793.33 FT
+INC: 2.26
+AZI: 139.55
+
+** Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+
+** Added LCM pills & drilling detergent to the system.
+
+** Washed up & washed dwn every stand prior to & after mwd survey.
+
+** Oh in good condition.
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.6ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 25TH OCTOBER 2026. @21:00 – 24:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** DRILLED 12-1/4” DIR HOLE IN ROTARY & SLIDING MODE F/946ft T/1050ft
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 400 gpm
+* SPP (on/off): 400/380 psi
+* RPM: 40
+* WOB: 0 - 2 kips
+* TORQUE (ON/OFF): 0 - 2/0- 1 kftlb.
+* STRING WT: ⬆️117⬇️117🔄113kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 44/43 sec
+* DYN LOSS: 8 - 10 bph.
+
+** LITHOLOGY @ 850 ft:
+* SAND: 90%
+* CLAY: 10%
+* LIGNITE: 0%
+
+** Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+
+** Added LCM pills & drilling detergent to the system.
+
+** Washed up & washed dwn every stand prior to & after mwd survey.
+
+** Oh in good condition.
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.6ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 26TH OCTOBER 2026. @06:00 – 09:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/1210ft T/1294ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 400 gpm
+* SPP (on/off): 400/380 psi
+* RPM: 40
+* WOB: 0 - 3 kips
+* TORQUE (ON/OFF): 0 - 2/0- 1 kftlb.
+* STRING WT: ⬆️125⬇️121🔄125kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 44/43 sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 1270ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1078.47ft*
+  * INC: 4.43
+  * AZI: 143.99
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 26TH OCTOBER 2026. @09:00 – 12:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/1294ft T/1428ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 380 gpm
+* SPP (on/off): 460/4300 psi
+* RPM: 40
+* WOB: 0 - 3 kips
+* TORQUE (ON/OFF): 0 - 2/0- 1 kftlb.
+* STRING WT: ⬆️127⬇️123🔄127kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 44/43 sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 1360ft:
+  * SAND: 70%
+  * CLAY: 20%
+  * LIGNITE: 10%
+
+*LAST MWD SURVEY @1267.39ft*
+  * INC: 7.22
+  * AZI: 142.24
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 26TH OCTOBER 2026. @12:00 – 15:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/1428ft T/1523ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 425 gpm
+* SPP (on/off): 530/500 psi
+* RPM: 40
+* WOB: 0 - 3 kips
+* TORQUE (ON/OFF): 0 - 2/0- 1 kftlb.
+* STRING WT: ⬆️132⬇️125🔄129kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 44/43 sec
+* DYN LOSS: 15 - 20 bph.
+
+** LITHOLOGY @ 1510ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1456ft*
+  * INC: 8.75
+  * AZI: 151.56
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 26TH OCTOBER 2026. @15:00 – 18:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/1523ft T/1644ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 450 gpm
+* SPP (on/off): 560/500 psi
+* RPM: 40
+* WOB: 0 - 5 kips
+* TORQUE (ON/OFF): 0 - 4/0- 2kftlb.
+* STRING WT: ⬆️132⬇️125🔄132kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 44/43 sec
+* DYN LOSS: 15 - 20 bph.
+
+** LITHOLOGY @ 1510ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1456ft*
+  * INC: 8.75
+  * AZI: 151.56
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 26TH OCTOBER 2026. @18:00 – 21:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/1644ft T/1733ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 475 gpm
+* SPP (on/off): 650/550 psi
+* RPM: 40
+* WOB: 5 -10 kips
+* TORQUE (ON/OFF): 2 - 4/1- 2kftlb.
+* STRING WT: ⬆️137⬇️127🔄134kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 44/43 sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 1720ft:
+  * SAND: 60%
+  * CLAY: 40%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1645.96ft*
+  * INC: 12.17º
+  * AZI: 145.95º
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 27TH OCTOBER 2026. @00:00 – 06:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/1807ft T/1975ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 500 gpm
+* SPP (on/off): 750/650 psi
+* RPM: 40
+* WOB: 5 -10 kips
+* TORQUE (ON/OFF): 2 - 4/1- 2kftlb.
+* STRING WT: ⬆️139⬇️128🔄136kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 45/44sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 1930ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1836.27ft*
+  * INC: 15.23º
+  * AZI: 136.31º
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 27TH OCTOBER 2026. @06:00 – 09:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/1975ft T/2092ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 475 gpm
+* SPP (on/off): 600/550 psi
+* RPM: 40
+* WOB: 0 -10 kips
+* TORQUE (ON/OFF): 2 - 4/1- 2kftlb.
+* STRING WT: ⬆️139⬇️128🔄136kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 45/44sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 2050ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1930.92ft*
+  * INC: 16.69º
+  * AZI: 132.77º
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 27TH OCTOBER 2026. @09:00 – 12:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/2092ft T/2186ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 525 gpm
+* SPP (on/off): 750/700 psi
+* RPM: 40
+* WOB: 0 -5 kips
+* TORQUE (ON/OFF): 2 - 4/1- 2kftlb.
+* STRING WT: ⬆️147⬇️132🔄140kips
+* MWT: 8.7 PPG
+* FV IN/OUT: 47/46sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 2140ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2026.01ft*
+  * INC: 17.72°
+  * AZI: 130.65°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 27TH OCTOBER 2026. @12:00 – 15:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/2186ft T/2281ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 525 gpm
+* SPP (on/off): 775/725 psi
+* RPM: 40
+* WOB: 0 -5 kips
+* TORQUE (ON/OFF): 2 - 4/1- 2kftlb.
+* STRING WT: ⬆️150⬇️132🔄142kips
+* MWT: 8.8 PPG
+* FV IN/OUT: 47/46sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 2230ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2215.59ft*
+  * INC: 21.11°
+  * AZI: 126.02°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 27TH OCTOBER 2026. @15:00 – 18:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/2281ft T/2398ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 525 gpm
+* SPP (on/off): 775/725 psi
+* RPM: 40
+* WOB: 0 -5 kips
+* TORQUE (ON/OFF): 2 - 4/1- 2kftlb.
+* STRING WT: ⬆️155⬇️134🔄144kips
+* MWT: 8.8 PPG
+* FV IN/OUT: 47/46sec
+* DYN LOSS: 8 - 10 bph.
+
+** LITHOLOGY @ 2363ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2215.59ft*
+  * INC: 21.11°
+  * AZI: 126.02°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 27TH OCTOBER 2026. @18:00 – 21:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/23981ft T/2510ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 550 gpm
+* SPP (on/off): 850/800 psi
+* RPM: 40
+* WOB: 3 -7 kips
+* TORQUE (ON/OFF): 4 - 5/2- 4kftlb.
+* STRING WT: ⬆️154⬇️134🔄146kips
+* MWT: 8.8 PPG
+* FV IN/OUT: 47/46sec
+* DYN LOSS: 8 - 10 bph.
+
+** LITHOLOGY @ 2470ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2405.55ft*
+  * INC: 24.23°
+  * AZI: 119.70°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 27TH OCTOBER 2026. @21:00 – 24:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/2510ft T/2643ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 550 gpm
+* SPP (on/off): 850/800 psi
+* RPM: 40
+* WOB: 3 10 kips
+* TORQUE (ON/OFF): 4 - 5/2- 4kftlb.
+* STRING WT: ⬆️157⬇️135🔄148kips
+* MWT: 8.8 PPG
+* FV IN/OUT: 46/45sec
+* DYN LOSS: 8 - 10 bph.
+
+** LITHOLOGY @ 2590ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2500.41ft*
+  * INC: 26.62°
+  * AZI: 118 17°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_.
+.
+
+*UTA-64 DRILLING UPDATE, RIG-4. WEDNESDAY 28TH OCTOBER 2026. @00:00 – 06:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/2643ft T/2755ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 550 gpm
+* SPP (on/off): 850/800 psi
+* RPM: 40
+* WOB: 5-10 kips
+* TORQUE (ON/OFF): 4 - 5/2- 4kftlb.
+* STRING WT: ⬆️157⬇️135🔄148kips
+* MWT: 8.8 PPG
+* FV IN/OUT: 46/45sec
+* DYN LOSS: 8 - 10 bph.
+
+** LITHOLOGY @ 2710ft:
+  * SAND: 60%
+  * CLAY: 40%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2595.67ft*
+  * INC: 28.76°
+  * AZI: 116 46°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. WEDNESDAY 28TH OCTOBER 2026. @06:00 – 09:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/2755ft T/2849ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 550 gpm
+* SPP (on/off): 850/800 psi
+* RPM: 40
+* WOB: 1-8 kips
+* TORQUE (ON/OFF): 4 - 5/2- 4kftlb.
+* STRING WT: ⬆️154⬇️137🔄150kips
+* MWT: 8.8 PPG
+* FV IN/OUT: 46/45sec
+* DYN LOSS: 4 - 6 bph.
+
+** LITHOLOGY @ 2800ft:
+  * SAND: 70%
+  * CLAY: 20%
+  * LIGNITE: 10%
+
+*LAST MWD SURVEY @2785.04ft*
+  * INC: 31.93°
+  * AZI: 114.52°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. WEDNESDAY 28TH OCTOBER 2026. @09:00 – 12:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/2849ft T/2948ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 600 gpm
+* SPP (on/off): 1020/950 psi
+* RPM: 40
+* WOB: 1-8 kips
+* TORQUE (ON/OFF): 4 - 6/2- 4kftlb.
+* STRING WT: ⬆️166⬇️137🔄152kips
+* MWT: 8.8 PPG
+* FV IN/OUT: 46/45sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 2920ft:
+  * SAND: 90%
+  * CLAY: 0%
+  * LIGNITE: 10%
+
+*LAST MWD SURVEY @2880.00ft*
+  * INC: 34.36°
+  * AZI: 114.80°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.8ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. WEDNESDAY 28TH OCTOBER 2026. @12:00 – 15:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/2948ft T/3051ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 600 gpm
+* SPP (on/off): 1075/1000 psi
+* RPM: 40
+* WOB: 1-5 kips
+* TORQUE (ON/OFF): 4 - 6/3 - 4kftlb.
+* STRING WT: ⬆️168⬇️138🔄153kips
+* MWT: 8.8 PPG
+* FV IN/OUT: 55/55sec
+* DYN LOSS: 10 - 12 bph.
+
+** LITHOLOGY @ 3040ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2974.68ft*
+  * INC: 35.03°
+  * AZI: 114.65°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.8ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+*UTA-64 DRILLING UPDATE, RIG-4. WEDNESDAY 28TH OCTOBER 2026. @15:00 – 18:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/3051ft T/3172ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 600 gpm
+* SPP (on/off): 1075/1000 psi
+* RPM: 40
+* WOB: 1-7 kips
+* TORQUE (ON/OFF): 4 - 6/3 - 4kftlb.
+* STRING WT: ⬆️170⬇️138🔄154kips
+* MWT: 8.9 PPG
+* FV IN/OUT: 47/46sec
+* DYN LOSS: 10 - 12 bph.
+
+** LITHOLOGY @ 3130ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3069.75ft*
+  * INC: 35.25°
+  * AZI: 114.54°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.8ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+*UTA-64 DRILLING UPDATE, RIG-4. WEDNESDAY 28TH OCTOBER 2026. @18:00 – 21:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/3172ft T/3280ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 625 gpm
+* SPP (on/off): 1150/1050 psi
+* RPM: 40
+* WOB: 5-12 kips
+* TORQUE (ON/OFF): 5 - 6/4 - 5kftlb.
+* STRING WT: ⬆️172⬇️138🔄155kips
+* MWT: 8.9 PPG
+* FV IN/OUT: 47/46sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 3220ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3164.85ft*
+  * INC: 38.28°
+  * AZI: 113.42°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.8ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. WEDNESDAY 28TH OCTOBER 2026. @21:00 – 24:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Drilled 12-1/4" dir hole in rotary & sliding mode F/3280ft T/3390ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 625 gpm
+* SPP (on/off): 1150/1050 psi
+* RPM: 40
+* WOB: 5-12 kips
+* TORQUE (ON/OFF): 5 - 6/4 - 5kftlb.
+* STRING WT: ⬆️175⬇️138🔄155kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 45/45sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 3340ft:
+  * SAND: 50%
+  * CLAY: 50%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3244.92ft*
+  * INC: 38.36°
+  * AZI: 113.55°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+*UTA-64 DRILLING UPDATE, RIG-4. THURSDAY 29TH OCTOBER 2026. @00:00 – 06:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/3390ft T/3545ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 650 gpm
+* SPP (on/off): 1200/1111 psi
+* RPM: 40
+* WOB: 1-8 kips
+* TORQUE (ON/OFF): 7 - 8/5 - 6kftlb.
+* STRING WT: ⬆️180⬇️139🔄156kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 45/45sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 3490ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3406.64ft*
+  * INC: 35.35°
+  * AZI: 113.34°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. THURSDAY 29TH OCTOBER 2026. @06:00 – 09:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/3545ft T/3642ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 650 gpm
+* SPP (on/off): 1200/1111 psi
+* RPM: 40
+* WOB: 1-8 kips
+* TORQUE (ON/OFF): 7 - 8/5 - 6kftlb.
+* STRING WT: ⬆️180⬇️139🔄156kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 45/45sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 3610ft:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3544.32ft*
+  * INC: 37.74°
+  * AZI: 113.08°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. THURSDAY 29TH OCTOBER 2026. @09:00 – 12:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/3642ft T/3703ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 650 gpm
+* SPP (on/off): 1220/1120 psi
+* RPM: 50
+* WOB: 1-8 kips
+* TORQUE (ON/OFF): 7 - 8/5 - 6kftlb.
+* STRING WT: ⬆️186⬇️140🔄160kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 46/47sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 3700ft:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3638.97ft*
+  * INC: 38.68°
+  * AZI: 112.55°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. THURSDAY 29TH OCTOBER 2026. @12:00 – 15:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/3703ft T/3835ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 650 gpm
+* SPP (on/off): 1250/1150 psi
+* RPM: 40
+* WOB: 1-8 kips
+* TORQUE (ON/OFF): 6 - 9/6 - 7kftlb.
+* STRING WT: ⬆️190⬇️140🔄162kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 46/47sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 3700ft:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3638.97ft*
+  * INC: 38.68°
+  * AZI: 112.55°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_...
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. THURSDAY 29TH OCTOBER 2026. @15:00 – 18:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/3835ft T/3894ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 650 gpm
+* SPP (on/off): 1250/1150 psi
+* RPM: 40
+* WOB: 1-8 kips
+* TORQUE (ON/OFF): 6 - 9/6 - 7kftlb.
+* STRING WT: ⬆️190⬇️140🔄162kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 46/47sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 3880ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3828.45ft*
+  * INC: 39.43°
+  * AZI: 111.90°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. THURSDAY 5th NOVEMBER 2026 @21:00 - 24:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** HPJSM prior to RIH NEW 12-1/4" DIR BHA
+
+** M/U & RIH 12-1/4" DIR BHA with: New 12-1/4" TCR bit (S/N:204833, IADC:117, dressed with 3 x 20, 1 x 16 CJ) + 9-5/8" mud motor (1.5 DEG AKO, 0.147 RPG) + S/stab W/FV + PONY NMDC + MWD COLLAR + NM handling DC + NMDC + NM saver sub & RIH T/117 FT.
+  * MOTOR PLAY: 0 MM.
+  * Marked motor high side, scribe line to NM handling collar & installed dual battery - operated probe: 450-880gpm, aligned & locked same. TFO: 360° (Total offset 232.96○°)
+
+** Monitoring well via T/tank
+
+** Cont’d C/out general maintenance and house-keeping.
+
+*Mwt in hole 8.8+ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA - 64 DRILLING UPDATE, RIG-4. SATURDAY 7th NOVEMBER 2026 @09:00 – 12:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling a 12-1/4” dir hole in rotary/slide mode F/1348ft T/1522ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every stand prior to & after mwd survey.
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 400 gpm
+  * SPP (on/off): 450/420 psi
+  * RPM: 40
+  * WOB: 2 - 7 kips
+  * TORQUE (ON/OFF): 1 - 2/0 - 1 kftlb.
+  * STRING WT: ⬆️130⬇️125🔄128kips
+  * MWT: 8.7 ppg
+  * FV IN/OUT: 42/41 sec
+  * DYN LOSS: 10 - 14 bph.
+
+** LITHOLOGY @1480FT:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*MWD SURVEY @1352.38FT*
+  *Inclination: 2.45º
+  *Azimuth: 132.60º
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA - 64 DRILLING UPDATE, RIG-4. SATURDAY 7th NOVEMBER 2026 @012:00 – 15:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling a 12-1/4” dir hole in rotary/slide mode F/1522ft T/1617ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every stand prior to & after mwd survey.
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 450 gpm
+  * SPP (on/off): 500/460 psi
+  * RPM: 40
+  * WOB: 2 - 5 kips
+  * TORQUE (ON/OFF): 1 - 2/0 - 1 kftlb.
+  * STRING WT: ⬆️130⬇️128🔄130kips
+  * MWT: 8.7 ppg
+  * FV IN/OUT: 42/43 sec
+  * DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @1600FT:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1543.27FT*
+  *Inclination: 6.57º
+  *Azimuth: 118.21º
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA - 64 DRILLING UPDATE, RIG-4. SATURDAY 7th NOVEMBER 2026 @015:00 – 18:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling a 12-1/4” dir hole in rotary/slide mode F/1617ft T/1711ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 475 gpm
+  * SPP (on/off): 600/550 psi
+  * RPM: 40
+  * WOB: 2 - 8 kips
+  * TORQUE (ON/OFF): 1 - 3/1 - 2kftlb.
+  * STRING WT: ⬆️133⬇️128🔄132kips
+  * MWT: 8.7 ppg
+  * FV IN/OUT: 42/43sec
+  * DYN LOSS: 10 - 15bph.
+
+** LITHOLOGY @1690FT:
+  * SAND: 40%
+  * CLAY: 60%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1543.27FT*
+  *Inclination: 6.57º
+  *Azimuth: 118.21º
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.7ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+*UTA - 64 DRILLING UPDATE, RIG-4. SATURDAY 7th NOVEMBER 2026 @018:00 – 21:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** @1711ft, circulated 3x BTU till shakers clean with 475gpm/550psi.
+
+** B/O TDS, RIH GYRO on wireline & conducted survey at flagged MWD survey depths.
+
+**POOH GYRO on wireline T/surface.
+
+** LITHOLOGY @1690FT:
+  * SAND: 40%
+  * CLAY: 60%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1637.72FT *
+  *Inclination: 8.94 º
+  *Azimuth: 109.94º
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.8ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 7th NOVEMBER 2026 @021:00 – 24:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling a 12-1/4” dir hole in rotary/slide mode F/1711ft T/1806ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 475 gpm
+  * SPP (on/off): 600/550 psi
+  * RPM: 40
+  * WOB: 2 - 7 kips
+  * TORQUE (ON/OFF): 1 - 3/1 - 2kftlb.
+  * STRING WT: ⬆️135⬇️130🔄133kips
+  * MWT: 8.8 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 7 - 10bph.
+
+** LITHOLOGY @1780FT:
+  * SAND: 40%
+  * CLAY: 60%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1732.59FT*
+  *Inclination: 10.83º
+  *Azimuth: 107.87º
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.8ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 8th NOVEMBER 2026 @00:00 – 06:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling 12-1/4” dir hole in rotary/slide mode F/1806ft T/1996ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 475 gpm
+  * SPP (on/off): 600/550 psi
+  * RPM: 40
+  * WOB: 2 - 7 kips
+  * TORQUE (ON/OFF): 1 - 3/1 - 2kftlb.
+  * STRING WT: ⬆️135⬇️130🔄133kips
+  * MWT: 8.8 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 7 - 10bph.
+
+** LITHOLOGY @1960FT:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @1827.68FT*
+  *Inclination: 12.91º
+  *Azimuth: 112.72º
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.8ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 8th NOVEMBER 2026 @06:00 – 09:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling 12-1/4” dir hole in rotary/slide mode F/1996ft T/2113ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 475 gpm
+  * SPP (on/off): 650/600 psi
+  * RPM: 40
+  * WOB: 1 - 8 kips
+  * TORQUE (ON/OFF): 1 - 3/1 - 2kftlb.
+  * STRING WT: ⬆️142⬇️132🔄141kips
+  * MWT: 8.8 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 7 - 10bph.
+
+** LITHOLOGY @2080FT:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2113.00FT*
+  *Inclination: 14.00°
+  *Azimuth: 120.10°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.8ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 8th NOVEMBER 2026 @09:00 – 12:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling 12¼” dir hole in rotary/slide mode F/2113ft T/2228ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 500gpm
+  * SPP (on/off): 680/630 psi
+  * RPM: 40
+  * WOB: 1 - 8 kips
+  * TORQUE (ON/OFF): 1 - 3/1 - 2kftlb.
+  * STRING WT: ⬆️148⬇️135🔄143kips
+  * MWT: 8.8 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 7 - 10bph.
+
+** LITHOLOGY @2170FT:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2111.04FT*
+  *Inclination: 14.88°
+  *Azimuth: 116.80°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.8ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 8th NOVEMBER 2026 @12:00 – 15:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling 12¼” dir hole in rotary/slide mode F/2228ft T/2346ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 500gpm
+  * SPP (on/off): 680/630 psi
+  * RPM: 40
+  * WOB: 1 - 8 kips
+  * TORQUE (ON/OFF): 1 - 3/1 - 2kftlb.
+  * STRING WT: ⬆️150⬇️135🔄145kips
+  * MWT: 8.9 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 7 - 10bph.
+
+** LITHOLOGY @2290FT:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2208.08FT*
+  *Inclination: 14.67°
+  *Azimuth: 115.22°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.9ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 8th NOVEMBER 2026 @15:00 – 18:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling 12¼” dir hole in rotary/slide mode F/2346ft T/2460ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 500gpm
+  * SPP (on/off): 700/650 psi
+  * RPM: 40
+  * WOB: 1 - 5kips
+  * TORQUE (ON/OFF): 1 - 3/1 - 2kftlb.
+  * STRING WT: ⬆️152⬇️138🔄147kips
+  * MWT: 8.9 ppg
+  * FV IN/OUT: 42/42sec
+  * DYN LOSS: 7 - 10bph.
+
+** LITHOLOGY @2410FT:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2301.13FT*
+  *Inclination: 15.85°
+  *Azimuth: 114.53°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.9ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 8th NOVEMBER 2026 @18:00 – 21:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling 12¼” dir hole in rotary/slide mode F/2460ft T/2562ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 525gpm
+  * SPP (on/off): 760/700 psi
+  * RPM: 40
+  * WOB: 1 - 5kips
+  * TORQUE (ON/OFF): 1 - 3/1 - 2kftlb.
+  * STRING WT: ⬆️152⬇️140🔄148kips
+  * MWT: 8.9 ppg
+  * FV IN/OUT: 42/42sec
+  * DYN LOSS: 7 - 10bph.
+
+** LITHOLOGY @2500FT:
+  * SAND: 60%
+  * CLAY: 30%
+  * LIGNITE: 10%
+
+*LAST MWD SURVEY @2395.29FT*
+  *Inclination: 17.18°
+  *Azimuth: 111.36°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.9ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 8th NOVEMBER 2026 @21:00 – 24:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling 12¼” dir hole in rotary/slide mode F/2562ft T/2654ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 525gpm
+  * SPP (on/off): 760/700 psi
+  * RPM: 40
+  * WOB: 1 - 5kips
+  * TORQUE (ON/OFF): 1 - 3/1 - 2kftlb.
+  * STRING WT: ⬆️152⬇️140🔄148kips
+  * MWT: 8.9 ppg
+  * FV IN/OUT: 42/42sec
+  * DYN LOSS: 10 - 12bph.
+
+** LITHOLOGY @2500FT:
+  * SAND: 60%
+  * CLAY: 30%
+  * LIGNITE: 10%
+
+*LAST MWD SURVEY @2490.91FT*
+  *Inclination: 19.70°
+  *Azimuth: 110.63°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.9ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 9th NOVEMBER 2026 @00:00 – 06:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling 12¼” dir hole in rotary/slide mode F/2654ft T/2775ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 525gpm
+  * SPP (on/off): 820/770 psi
+  * RPM: 40
+  * WOB: 5 - 12kips
+  * TORQUE (ON/OFF): 2 - 4/1 - 3kftlb.
+  * STRING WT: ⬆️160⬇️140🔄150kips
+  * MWT: 8.9 ppg
+  * FV IN/OUT: 42/42sec
+  * DYN LOSS: 10 - 12bph.
+
+** LITHOLOGY @2740FT:
+  * SAND: 40%
+  * CLAY: 60%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2681.12FT*
+  *Inclination: 25.37°
+  *Azimuth: 112.80°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.9ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 9th NOVEMBER 2026 @06:00 – 09:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling 12¼” dir hole in rotary/slide mode F/2775ft T/2885ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 525gpm
+  * SPP (on/off): 820/770 psi
+  * RPM: 40
+  * WOB: 1 - 8kips
+  * TORQUE (ON/OFF): 2 - 4/1 - 3kftlb.
+  * STRING WT: ⬆️160⬇️140🔄152kips
+  * MWT: 8.9 ppg
+  * FV IN/OUT: 42/42sec
+  * DYN LOSS: 10 - 12bph.
+
+** LITHOLOGY @2830FT:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2774.96FT*
+  *Inclination: 27.22°
+  *Azimuth: 111.44°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 8.9ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 9th NOVEMBER 2026 @09:00 – 12:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling ahead 12¼” dir hole in rotary/slide mode F/2885ft T/2946ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS:*
+  * FLOW RATE: 525gpm
+  * SPP (on/off): 850/800 psi
+  * RPM: 40
+  * WOB: 1 - 8kips
+  * TORQUE (ON/OFF): 2 - 4/1 - 3kftlb.
+  * STRING WT: ⬆️163⬇️155🔄140kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 8 - 10bph.
+
+** LITHOLOGY @21920FT:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2870.25FT*
+  *Inclination: 28.26°
+  *Azimuth: 110.61°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 9th NOVEMBER 2026 @12:00 – 15:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling ahead 12¼” dir hole in rotary/slide mode F/2946ft T/3055ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 525gpm
+  * SPP (on/off): 850/800 psi
+  * RPM: 40
+  * WOB: 1 - 5kips
+  * TORQUE (ON/OFF): 3 - 5/1 - 3kftlb.
+  * STRING WT: ⬆️168⬇️142🔄155kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 10 - 13bph.
+
+** LITHOLOGY @3010FT:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @2965.58FT*
+  *Inclination: 27.38°
+  *Azimuth: 113.13°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 9th NOVEMBER 2026 @15:00 – 18:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling ahead 12¼” dir hole in rotary/slide mode F/3055ft T/3134ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 525gpm
+  * SPP (on/off): 850/800 psi
+  * RPM: 40
+  * WOB: 1 - 5kips
+  * TORQUE (ON/OFF): 3 - 5/1 - 3kftlb.
+  * STRING WT: ⬆️168⬇️142🔄155kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 10 - 13bph.
+
+** LITHOLOGY @3130FT:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3061.13FT*
+  *Inclination: 30.06°
+  *Azimuth: 115.52°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 9th NOVEMBER 2026 @18:00 – 21:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling ahead 12¼” dir hole in rotary/slide mode F/3134ft T/3228ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 550gpm
+  * SPP (on/off): 900/850 psi
+  * RPM: 40
+  * WOB: 1 - 7kips
+  * TORQUE (ON/OFF): 3 - 5/3 - 4kftlb.
+  * STRING WT: ⬆️170⬇️142🔄157kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 5 - 10bph.
+
+** LITHOLOGY @3190FT:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3061.13FT*
+  *Inclination: 30.06°
+  *Azimuth: 115.52°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. MONDAY 9th NOVEMBER 2026 @21:00 – 24:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling ahead 12¼” dir hole in rotary/slide mode F/3228ft T/3323ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 550gpm
+  * SPP (on/off): 900/850 psi
+  * RPM: 40
+  * WOB: 1 - 7kips
+  * TORQUE (ON/OFF): 3 - 5/3 - 4kftlb.
+  * STRING WT: ⬆️170⬇️142🔄157kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 41/42sec
+  * DYN LOSS: 5 - 10bph.
+
+** LITHOLOGY @3280FT:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3250.23FT*
+  *Inclination: 31.00°
+  *Azimuth: 114.75°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 10th NOVEMBER 2026 @00:00 – 06:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drilling ahead 12¼” dir hole in rotary/slide mode F/3323ft T/3500ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 550gpm
+  * SPP (on/off): 950/900 psi
+  * RPM: 40
+  * WOB: 5 - 7kips
+  * TORQUE (ON/OFF):5 - 7/3 - 5kftlb.
+  * STRING WT: ⬆️175⬇️142🔄160kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 42/42sec
+  * DYN LOSS: 5 - 10bph.
+
+** LITHOLOGY @3430FT:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3345.12FT*
+  *Inclination: 32.33°
+  *Azimuth: 115.33°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 10th NOVEMBER 2026 @09:00 – 12:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drlg ahead 12¼” dir hole in rotary/slide mode F/3565ft T/3644ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 600gpm
+  * SPP (on/off): 1100/1050 psi
+  * RPM: 40
+  * WOB: 1 - 10kips
+  * TORQUE (ON/OFF):5 - 7/3 - 5kftlb.
+  * STRING WT: ⬆️175⬇️142🔄160kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 42/43sec
+  * DYN LOSS: 5 - 10bph.
+
+** LITHOLOGY @3580FT:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3535.10FT*
+  *Inclination: 30.38°
+  *Azimuth: 115.69°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 10th NOVEMBER 2026 @12:00 – 15:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drlg ahead 12¼” dir hole in rotary/slide mode F/3644ft T/3703ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 600gpm
+  * SPP (on/off): 1100/1050 psi
+  * RPM: 40
+  * WOB: 1 - 5kips
+  * TORQUE (ON/OFF):6 - 7/5 - 6kftlb.
+  * STRING WT: ⬆️185⬇️145🔄165kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 41/41sec
+  * DYN LOSS: 5 - 10bph.
+
+** LITHOLOGY @3700FT:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3629.54FT*
+  *Inclination: 29.35°
+  *Azimuth: 115.97°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 10th NOVEMBER 2026 @15:00 – 18:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drlg ahead 12¼” dir hole in rotary/slide mode F/3703ft T/3798ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 600gpm
+  * SPP (on/off): 1150/1100 psi
+  * RPM: 40
+  * WOB: 1 - 5kips
+  * TORQUE (ON/OFF):6 - 7/5 - 6kftlb.
+  * STRING WT: ⬆️188⬇️146🔄167kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 42/41sec
+  * DYN LOSS: 5 - 10bph.
+
+** LITHOLOGY @3760FT:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3629.54FT*
+  *Inclination: 29.35°
+  *Azimuth: 115.97°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 10th NOVEMBER 2026 @18:00 – 21:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drlg ahead 12¼” dir hole in rotary/slide mode F/3798ft T/3893ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 650gpm
+  * SPP (on/off): 1250/1200 psi
+  * RPM: 40
+  * WOB: 1 - 5kips
+  * TORQUE (ON/OFF):7 - 8/6 - 7kftlb.
+  * STRING WT: ⬆️190⬇️147🔄168kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 42/41sec
+  * DYN LOSS: 5 - 10bph.
+
+** LITHOLOGY @3820FT:
+  * SAND: 70%
+  * CLAY: 30%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3699.08FT*
+  *Inclination: 30.48°
+  *Azimuth: 114.88°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. TUESDAY 10th NOVEMBER 2026 @21:00 – 24:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drlg ahead 12¼” dir hole in rotary/slide mode F/3893ft T/3950ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & washed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 650gpm
+  * SPP (on/off): 1250/1200 psi
+  * RPM: 40
+  * WOB: 1 - 5kips
+  * TORQUE (ON/OFF):7 - 8/6 - 7kftlb.
+  * STRING WT: ⬆️190⬇️147🔄168kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 42/41sec
+  * DYN LOSS: 5 - 10bph.
+
+** LITHOLOGY @3895FT:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3793.56FT*
+  *Inclination: 28.72°
+  *Azimuth: 113.46°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. WEDNESDAY 11th NOVEMBER 2026 @00:00 – 06:00 HRS*
+
+*12-1/4” DIR HOLE OPERATION*
+
+** Cont’d drlg ahead 12¼” dir hole in rotary/slide mode F/3950ft T/4100ft
+  * Pumped 20 bbl hi-vis/lo-vis pill as required for each std drilled.
+  * Added LCM pills & drilling detergent to the system.
+  * Washed up & reamed dwn every std prior to & after MWD survey.
+  * OH in good condition.
+
+*DRILLING PARAMETERS: *
+  * FLOW RATE: 675gpm
+  * SPP (on/off): 1300/1250 psi
+  * RPM: 40
+  * WOB: 5 - 7kips
+  * TORQUE (ON/OFF):7 - 8/6 - 7kftlb.
+  * STRING WT: ⬆️195⬇️150🔄168kips
+  * MWT: 9.0 ppg
+  * FV IN/OUT: 40/42sec
+  * DYN LOSS: 5 - 10bph.
+
+** LITHOLOGY @4060FT:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @3983.52FT*
+  *Inclination: 26.81°
+  *Azimuth: 112.74°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. FRIDAY 13TH NOVEMBER 2026. @12:00 – 15:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4100ft T/4208ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 675gpm
+* SPP (on/off): 1400/1340 psi
+* RPM: 60
+* WOB: 2-5 kips
+* TORQUE (ON/OFF): 8 - 9/7 - 8kftlb.
+* STRING WT: ⬆️204⬇️151🔄173kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 45/45sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 4180ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4077.45ft*
+  * INC: 26.00°
+  * AZI: 114.38°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_.
+
+*UTA-64 DRILLING UPDATE, RIG-4. FRIDAY 13TH NOVEMBER 2026. @15:00 – 18:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4208ft T/4267ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 700gpm
+* SPP (on/off): 1400/1340 psi
+* RPM: 60
+* WOB: 2-5 kips
+* TORQUE (ON/OFF): 8 - 9/7 - 8kftlb.
+* STRING WT: ⬆️204⬇️151🔄173kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 45/45sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 4140ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4168.48ft*
+  * INC: 28.81°
+  * AZI: 113.18°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. FRIDAY 13TH NOVEMBER 2026. @18:00 – 21:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4267ft T/4333ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added Lcm/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+  * Oh in good condition.
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 675gpm
+* SPP (on/off): 1460/1400 psi
+* RPM: 60
+* WOB: 2-12 kips
+* TORQUE (ON/OFF): 8 - 9/7 - 8kftlb.
+* STRING WT: ⬆️204⬇️151🔄173kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 45/45sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 4300ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4168.48ft*
+  * INC: 28.81°
+  * AZI: 113.18°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. FRIDAY 13TH NOVEMBER 2026. @21:00 – 24:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4333ft T/4425ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added LCM/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 700gpm
+* SPP (on/off): 1560/1500 psi
+* RPM: 60
+* WOB: 2-12 kips
+* TORQUE (ON/OFF): 9 - 10/8 - 9kftlb.
+* STRING WT: ⬆️205⬇️153🔄177kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 43/42sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 4360ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4263.90ft*
+  * INC: 28.59°
+  * AZI: 112.86°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team*_
+
+.*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 14TH NOVEMBER 2026. @00:00 – 06:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4425ft T/4645ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added LCM/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 700gpm
+* SPP (on/off): 1600/1550 psi
+* RPM: 60
+* WOB: 2-10 kips
+* TORQUE (ON/OFF): 9 - 10/8 - 9kftlb.
+* STRING WT: ⬆️210⬇️153🔄177kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 44/43sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 4630ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4548.99ft*
+  * INC: 30.18°
+  * AZI: 113.49°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 14TH NOVEMBER 2026. @06:00 – 09:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4425ft T/4645ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added LCM/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 700gpm
+* SPP (on/off): 1600/1550 psi
+* RPM: 60
+* WOB: 2-10 kips
+* TORQUE (ON/OFF): 9 - 10/8 - 9kftlb.
+* STRING WT: ⬆️210⬇️153🔄177kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 44/43sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 4690ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4548.99ft*
+  * INC: 30.18°
+  * AZI: 113.49°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team
+
+*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 14TH NOVEMBER 2026. @09:00 – 12:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4645ft T/4741ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added LCM/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 725gpm
+* SPP (on/off): 1650/1600 psi
+* RPM: 60
+* WOB: 1-10 kips
+* TORQUE (ON/OFF): 9 - 10/8 - 9kftlb.
+* STRING WT: ⬆️210⬇️153🔄177kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 44/43sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 4720ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4643.24ft*
+  * INC: 32.73°
+  * AZI: 112.75
+
+** Monitoring well via A/tank.
+
+** While washing up at T/4,730 ft / T/4,688 ft (53 ft off bottom), rig power failed.
+  * Gas Generator #4 tripped, causing all 5 gas generators to shut down.
+  * Diesel generator was started, circulation was established, and drill string was reciprocated freely while power system was restored.
+
+** Downtime on BOGEL
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team
+
+*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 14TH NOVEMBER 2026. @22:00 – 15:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4741ft T/4835ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added LCM/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 750gpm
+* SPP (on/off): 1780/1720 psi
+* RPM: 60
+* WOB: 2-10 kips
+* TORQUE (ON/OFF): 10 - 11/8 - 10kftlb.
+* STRING WT: ⬆️217⬇️156🔄180kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 44/43sec
+* DYN LOSS: 5 - 8 bph.
+
+** LITHOLOGY @ 4810ft:
+  * SAND: 60%
+  * CLAY: 40%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4737.63ft*
+  * INC: 30.80°
+  * AZI: 112.82°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team
+
+
+*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 14TH NOVEMBER 2026. @15:00 – 18:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4835ft T/4892ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added LCM/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 750gpm
+* SPP (on/off): 1780/1720 psi
+* RPM: 60
+* WOB: 2-10 kips
+* TORQUE (ON/OFF): 10 - 11/8 - 10kftlb.
+* STRING WT: ⬆️217⬇️156🔄180kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 44/43sec
+* DYN LOSS: 5 - 8 bph.
+
+** LITHOLOGY @ 4840ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4737.63ft*
+  * INC: 30.80°
+  * AZI: 112.82°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team
+
+*UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 14TH NOVEMBER 2026. @18:00 – 21:00 HRS*
+
+*12¼” DIR HOLE OPERATION*
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4892ft T/4965ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added LCM/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+
+*DRILLING PARAMETERS:*
+* FLOW RATE: 750gpm
+* SPP (on/off): 1800/1740 psi
+* RPM: 60
+* WOB: 2-12 kips
+* TORQUE (ON/OFF): 10 - 11/8 - 10kftlb.
+* STRING WT: ⬆️217⬇️156🔄183kips
+* MWT: 9.0 PPG
+* FV IN/OUT: 44/43sec
+* DYN LOSS: 5 - 8 bph.
+
+** LITHOLOGY @ 4930ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+*LAST MWD SURVEY @4832.52ft*
+  * INC: 32.85°
+  * AZI: 112.94°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+*Mwt in hole 9.0ppg WBM*
+
+*16" CP SHOE @247FT*
+
+_*Well Eng'g Team
+
+
+[08:57, 11/15/2026] Caleb OBI: UTA-64 DRILLING UPDATE, RIG-4. SATURDAY 14TH NOVEMBER 2026. @21:00 – 24:00 HRS
+
+12¼” DIR HOLE OPERATION
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/4965ft T/5072ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added LCM/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+
+DRILLING PARAMETERS:
+* FLOW RATE: 750gpm
+* SPP (on/off): 1800/1740 psi
+* RPM: 60
+* WOB: 2-12 kips
+* TORQUE (ON/OFF): 10 - 11/8 - 10kftlb.
+* STRING WT: ⬆️220⬇️156🔄183kips
+* MWT: 9.1 PPG
+* FV IN/OUT: 44/43sec
+* DYN LOSS: 10 - 15 bph.
+
+** LITHOLOGY @ 5020ft:
+  * SAND: 80%
+  * CLAY: 20%
+  * LIGNITE: 0%
+
+LAST MWD SURVEY @4927.48ft
+  * INC: 32.12°
+  * AZI: 114.38°
+
+** Monitoring well…
+[08:57, 11/15/2026] Caleb OBI: UTA-64 DRILLING UPDATE, RIG-4. SUNDAY 15TH NOVEMBER 2026. @00:00 – 06:00 HRS
+
+12¼” DIR HOLE OPERATION
+
+** Cont'd drilling ahead 12¼" dir hole in rotary & sliding mode F/5072ft T/5248ft
+  * Pumped 20bbl hi-vis/lo-vis LCM pill as required for each std drilled
+  * Added LCM/lube pills & drilling detergent to the system
+  * Washed up & washed on every stand prior to & after taking MWD surveys
+
+DRILLING PARAMETERS:
+* FLOW RATE: 750gpm
+* SPP (on/off): 1900/1850 psi
+* RPM: 60
+* WOB: 5-12 kips
+* TORQUE (ON/OFF): 10 - 12/8 - 10kftlb.
+* STRING WT: ⬆️229⬇️158🔄185kips
+* MWT: 9.1 PPG
+* FV IN/OUT: 44/43sec
+* DYN LOSS: 5 - 10 bph.
+
+** LITHOLOGY @ 5200ft:
+  * SAND: 90%
+  * CLAY: 10%
+  * LIGNITE: 0%
+
+LAST MWD SURVEY @5116.20ft
+  * INC: 30.88°
+  * AZI: 114.25°
+
+** Monitoring well via A/tank.
+
+** Cont’d with general maintenance and house-keeping.
+
+Mwt in hole 9.0ppg WBM
+
+16" CP SHOE @247FT
+
+_*Well Eng'g Team
