@@ -1,0 +1,10 @@
+,value
+activities,58.0
+footage_report_total,8395.0
+footage_sensor_total,8079.6
+median_pct_diff_footage,12.239970970060373
+median_pct_diff_rop_report_vs_sensor_elapsed,12.239970970060376
+median_ratio_report_to_onbottom,0.8405555555555556
+median_onbottom_share,0.8405555555555555
+spearman_report_vs_onbottom,0.9064783928730363
+pearson_log_report_vs_onbottom,0.9178888922331175
