@@ -1,0 +1,8 @@
+,value
+windows,45.0
+median_pct_diff_footage_report_vs_sensor,8.460023388933124
+median_onbottom_share,0.7777777777777778
+median_ratio_shift_to_onbottom,0.7777777777777778
+spearman_shift_report_vs_onbottom,0.5248558792993704
+cv_shift_rop,0.8483016291720175
+cv_onbottom_rop,1.0324115565944096

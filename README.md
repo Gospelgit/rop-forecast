@@ -1,7 +1,6 @@
-# Can we predict rate of penetration from open drilling data?
+# Forecasting Rate of Penetration from Rig Reports: Forward Tests on FORGE, Volve and a Niger Delta Well
 
-Rolling-depth backtest of ROP prediction on Utah FORGE well 58-32, later compared with
-Nigerian onshore rig reports.
+Can machine learning predict rate of penetration (ROP) on a section of a well it has never seen? This repo runs honest forward tests (train on the past, test on the future) on Utah FORGE 58-32, Equinor Volve and a Niger Delta well, compares ML with physics models and a simple persistence baseline, and checks how well rig reports match 1-second sensor data on FORGE 78B-32.
 
 ## Method
 At each origin depth the models train only on footage drilled above it, predict the next
@@ -32,6 +31,14 @@ surveys. It flags impossible values (negative footage, typo depths, duplicated r
 of guessing, and never stores sender names. The reports are confidential, so they live in
 `data/private/`, which git ignores.
 
+## Volve check (USROP benchmark)
+`src/volve_usrop.py` runs our models on the USROP benchmark (seven Volve wells; Tunkiel, Sui &
+Wiktorski 2020, DOI 10.1016/j.petrol.2020.108069, CC BY-NC-SA 4.0) using the paper's Continuous
+Learning scenario, and compares with the paper's saved reference results. Get the data with:
+```
+git clone https://github.com/AndrzejTunkiel/USROP.git data/raw/usrop
+```
+
 ## Run
 ```
 python -m venv .venv
@@ -41,6 +48,7 @@ cd src
 python load_forge.py           # clean the data
 python backtest.py             # run every model in the rolling backtest
 python resolution.py           # 1 ft vs 3-hour report resolution
+python volve_usrop.py          # Volve benchmark, ~4 minutes
 ```
 
 ## Data
