@@ -16,6 +16,7 @@ Our model choices mirror the FORGE study, with windows converted to samples
   bourgoyne_recent   reduced Bourgoyne-Young on the last 1,731 samples
   ml_raw             gradient boosting on WOB, RPM, torque, SPP, flow; all history
   ml_raw_recent1000  same, last 5,770 samples (~1,000 ft)
+  ml_gamma           ml_raw plus gamma ray (added afterwards to test the lithology gap)
 Paper reference results (GBR, XGB, RF, AdaBoost, KNN, Bingham) come from the authors'
 saved arrays (Code/twd.npy, twd_bing.npy); they used all columns, including depth.
 """
@@ -33,7 +34,7 @@ STEP = 577                      # paper's fixed split, ~30 m
 RECENT_PHYS, RECENT_ML = 3 * STEP, 10 * STEP
 COLS = {"Measured Depth m": "depth", "Weight on Bit kkgf": "wob", "Average Standpipe Pressure kPa": "spp",
         "Average Surface Torque kN.m": "torque", "Rate of Penetration m/h": "rop",
-        "Average Rotary Speed rpm": "rpm", "Mud Flow In L/min": "flow"}
+        "Average Rotary Speed rpm": "rpm", "Mud Flow In L/min": "flow", "USROP Gamma gAPI": "gamma"}
 RAW = ["wob", "rpm", "torque", "spp", "flow"]
 EPS = 0.1  # floor for logs; the benchmark keeps every sample, including near-zero values
 
@@ -88,6 +89,12 @@ def ml_raw(tr, te):
     return _gbm().fit(tr[RAW], tr.rop).predict(te[RAW])
 
 
+def ml_gamma(tr, te):
+    """ml_raw plus gamma ray (a rock-type proxy), to test whether lithology closes the gap."""
+    cols = RAW + ["gamma"]
+    return _gbm().fit(tr[cols], tr.rop).predict(te[cols])
+
+
 def ml_raw_recent1000(tr, te):
     tr = tr.tail(RECENT_ML)
     return _gbm().fit(tr[RAW], tr.rop).predict(te[RAW])
@@ -103,7 +110,8 @@ def clipped(fn):
 
 
 MODELS = {"persistence": persistence, "teale_energy": clipped(teale), "bingham_recent": clipped(bingham_recent),
-          "bourgoyne_recent": clipped(bourgoyne_recent), "ml_raw": ml_raw, "ml_raw_recent1000": ml_raw_recent1000}
+          "bourgoyne_recent": clipped(bourgoyne_recent), "ml_raw": ml_raw, "ml_raw_recent1000": ml_raw_recent1000,
+          "ml_gamma": ml_gamma}
 
 
 def continuous(df):

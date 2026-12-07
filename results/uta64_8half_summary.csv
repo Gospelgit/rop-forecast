@@ -1,0 +1,8 @@
+test,model,n,mae_fph,median_ape
+A_rolling_8half,mean_last3,24,5.8,19.8
+A_rolling_8half,persistence,24,7.5,17.3
+A_rolling_8half,ridge_params,24,6.8,18.2
+B_transfer_12to8half,gbm_from_12in,28,13.0,39.2
+B_transfer_12to8half,last_12in_value,28,7.9,26.9
+B_transfer_12to8half,mean_12in,28,8.0,21.6
+B_transfer_12to8half,ridge_from_12in,28,12.6,42.7

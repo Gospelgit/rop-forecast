@@ -65,4 +65,15 @@ def ml_hybrid(train, test):
     return test.rop_recent.to_numpy() * np.exp(m.predict(test[feats]))
 
 
+def _recent_only(fn, ft):
+    def wrapped(train, test):
+        return fn(train[train.depth_ft > train.depth_ft.max() - ft], test)
+    return wrapped
+
+
+# Recent-window versions. Both windows were fixed before running: 300 ft matches the
+# physics models; 1,000 ft gives the trees roughly three times more rows.
 ML = {"ml_raw": ml_raw, "ml_hybrid": ml_hybrid}
+for ft in (300, 1000):
+    ML[f"ml_raw_recent{ft}"] = _recent_only(ml_raw, ft)
+    ML[f"ml_hybrid_recent{ft}"] = _recent_only(ml_hybrid, ft)
